@@ -1,0 +1,33 @@
+.feedback-form-panel {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  display: grid;
+  gap: 18px;
+}
+
+.feedback-form-panel h2 {
+  margin: 0;
+}
+
+.form-success,
+.form-error {
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.form-success {
+  background: #ecfccb;
+  color: #365314;
+}
+
+.form-error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.feedback-form-panel .mobile-button {
+  width: fit-content;
+}
